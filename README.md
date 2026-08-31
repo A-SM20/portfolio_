@@ -1,4 +1,4 @@
-# Ananth S Mahadev — Portfolio
+# Ananth S Mahadev [Portfolio]
 
 [![Portfolio Preview](https://img.shields.io/badge/Status-Live-success)](#) 
 [![Tech Stack](https://img.shields.io/badge/Tech-React_|_Tailwind_|_Framer_Motion-blue)](#)
